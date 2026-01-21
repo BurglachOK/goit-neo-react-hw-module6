@@ -1,0 +1,6 @@
+.phonebookWrap {
+    display: block;
+    flex-direction: column;
+    padding: 20px;
+    min-height: 800px;
+}
